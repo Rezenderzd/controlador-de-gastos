@@ -1,0 +1,618 @@
+:root{
+    --vermelho--:#ff2156;
+    --verde--:#00be78;
+    --cinza--:#999999;
+    --branco--:#ffffff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #f8eeec;
+}
+
+.login{
+    background-color: var(--branco--);
+    width: 30%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5%;
+    border-radius: 20px;
+}
+
+.cadastro{
+    background-color: var(--branco--);
+    width: 30%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 1%;
+    border-radius: 20px;
+}
+
+.boas-vindas-retorno, .mensagem-cadastro{
+    background-image: linear-gradient(to right, #ff2156, #fa2b37 );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--branco--);
+    padding-block: 10px;
+    border-radius: 20px 20px 0px 0;
+}
+
+form{
+    margin-top: 40px;
+    margin-left: 70px;
+}
+
+.informacoes-login, .informacoes-cadastro{
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+
+#label-email, #label-senha{
+    font-weight: 500;
+}
+
+#input-email, #input-senha,
+#input-nome-cadastro, #input-email-cadastro,
+#input-confirmar-senha-cadastro, #input-senha-cadastro{
+    width: 90%;
+    border: 1px solid var(--vermelho--);
+    border-radius: 7px;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+
+#input-email::placeholder, #input-senha::placeholder{
+    padding-left: 5px;
+}
+
+.fa-solid{
+    position: absolute;
+    left: 1150px;
+    top: 377px;
+    cursor: pointer;
+}
+
+.lembrar-senha{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 70px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+.aceitar-termos{
+    margin-right: 70px;
+    margin-top: 40px;
+    padding-bottom: 20px;
+}
+
+#esqueceu-senha{
+    text-decoration: none;
+    color: var(--vermelho--);
+}
+
+#checkbox-lembrar, #checkbox-aceitar-termos{
+    accent-color: var(--vermelho--);
+}
+
+#esqueceu-senha:hover, span:hover{
+    text-decoration:underline solid;
+    cursor:pointer
+}
+
+.btn-entrar, .btn-criar-conta{
+    width: 80%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+    border-radius: 8px;
+    color: var(--branco--);
+    background-image: linear-gradient(to right, #ff2156, #fa2b37 );
+    border: none;
+    box-shadow: 1px 1px 10px black;
+}
+
+.btn-entrar:hover, .btn-logar:hover{
+    background-image: linear-gradient(to right, #fa2b37, #ff2156);
+}
+
+.continue-com{
+    margin-top: 20px;
+    color: var(--cinza--);
+    text-align: center;
+    display: flex;               /* necessário */
+    align-items: center;         /* alinha verticalmente */
+    justify-content: center;     /* mantém o texto centralizado */
+}
+
+.continue-com::after, .continue-com::before{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--cinza--);
+    margin: 0 15px;
+}
+
+.botoes-google-github{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+}
+
+.botoes-google-github > button > p {
+    margin: 0;    /* Remove a margem padrão do <p> */
+}
+
+.botoes-google-github > button{
+    width: 200px;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: transparent;
+    gap: 8px;
+    border-radius: 8px;
+    border: 0.5px solid var(--cinza--) !important;
+}
+
+.botoes-google-github > button :hover{
+    cursor: pointer;
+}
+
+.cadastrar-conta, .logar-conta{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding-bottom: 50px;
+}
+
+.cadastrar-conta>button, .logar-conta>button{
+    text-align: center;
+    border: none;
+    color: var(--vermelho--);
+    background-color: transparent;
+    margin: 0;
+    padding: 0;
+}
+
+.cadastrar-conta>p, .logar-conta>p{
+    margin: 0;
+    padding: 0;
+}
+
+.cadastrar-conta>button:hover, .logar-conta>button:hover{
+    text-decoration: solid underline;
+    cursor: pointer;
+}
+
+.continuar-concorda-termos{
+    text-align: center;
+    margin-top: 30px;
+    width: 30%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#senha-cadastro-ver, #senha-cadastro-invisivel{
+    position: absolute;
+    top: 385px;
+    left: 1150px;
+}
+
+#confirmar-senha-cadastro-ver, #confirmar-senha-cadastro-invisivel{
+    position: absolute;
+    left: 1150px;
+    top: 470px;
+}
+
+span{
+    color: var(--vermelho--);
+}
+
+#aviso-criar-conta, #aviso-login{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    text-decoration: none;
+    cursor: default;
+}
+
+.fa-arrow-right-from-bracket{
+    position: relative;
+    left: 0;
+    top: 0;
+}
+
+header.d-block{
+    display: flex !important;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-right: 7%;
+    margin-left: 5%;
+    margin-top: 100px;
+}
+
+header.d-none {
+    display: none !important;
+}
+
+.texto-header{
+    font-size: 26px;
+    gap: 30px;
+}
+
+#btn-sair{
+    display: flex;
+    flex-direction: row;
+    border: 1px solid var(--vermelho--);
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+    border-radius: 10px;
+    padding-inline: 20px;
+    padding-block: 0;
+    height: 45px;
+    background-color: var(--branco--);
+}
+
+#btn-sair>p{
+    margin: 0;
+    padding: 0;
+}
+
+.fa-dollar-sign{
+    position: relative;
+    background-color: var(--vermelho--);
+    display: flex;
+    padding: 10px;
+    font-size: 23px;
+    height: 50px;
+    width: 50px;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+.sessao-informacoes-salario{
+    display: flex;
+    margin-top: 60px;
+}
+
+.area-salario, .area-gastos, .area-resto{
+    margin-left: 100px;
+    background-color: var(--branco--);
+    padding: 30px;
+    border-radius: 10px;
+    width: 500px;
+    box-shadow:
+    0 4px 8px rgba(255, 0, 90, 0.05),
+    0 8px 20px rgba(255, 0, 90, 0.04);
+}
+
+.area-salario__informacoes, .area-gastos__informacoes, .area-resto__informacoes{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fa-pen{
+    position: relative;
+    left: 0;
+    top: 0;
+    font-size: 14px;
+
+}
+
+#definir-salario{
+    margin: 0 auto; 
+    width: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: solid var(--vermelho--) 0.5px;
+    padding-block: 5px;
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+#definir-salario.d-none{
+    display: none !important;
+}
+
+#definir-salario>p{
+    padding: 0;
+    margin: 0;
+}
+
+#total-gasto{
+    font-size: 18px;
+}
+
+#total-gasto:hover{
+    text-decoration: none;
+    cursor:auto;
+}
+
+.fa-arrow-trend-down{
+    background-image:linear-gradient(135deg, #ff2156, #fa2b37);
+    position: relative;
+    display: flex;
+    padding: 10px;
+    font-size: 23px;
+    height: 50px;
+    width: 50px;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+.fa-arrow-trend-up{
+    background-image:linear-gradient(135deg, #00c65b, #00be78);
+    position: relative;
+    display: flex;
+    padding: 10px;
+    font-size: 23px;
+    height: 50px;
+    width: 50px;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+.total-restante-positivo{
+    font-size: 18px;
+    color: var(--verde--);
+}
+
+.total-restante-negativo{
+    font-size: 18px;
+    color: var(--vermelho--);
+}
+
+.total-restante-positivo:hover, .total-restante-negativo:hover{
+    text-decoration: none;
+    cursor:auto;
+}
+
+#input-salario{
+    border-radius: 7px;
+    width: 300px;
+    border: 1px solid var(--vermelho--);
+    padding-left: 10px; 
+}
+
+#input-salario::placeholder{
+    padding-left: 5px;
+}
+
+
+.botoes-salario{
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#botao-salvar-salario{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    color: var(--branco--);
+    background-image: linear-gradient(to right, #00c65b, #00be78 );
+    border: none;
+    padding-block: 5px;
+    gap: 5px;
+}
+
+.fa-check, .fa-x{
+    position: relative;
+    display: flex;
+    padding: 10px;
+    font-size: 14px;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+#botao-salvar-salario>p{
+    margin: 0;
+    padding: 0;
+}
+
+#botao-cancelar{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    color: var(--branco--);
+    background-color: transparent;
+    border: 1px solid #d6dae0;
+    padding-block: 5px;
+    gap: 5px;
+}
+
+#botao-cancelar>p{
+    color: #000;
+    margin: 0;
+    padding: 0;
+}
+
+.sessao_porcentagem_salario{
+    margin-left: 100px;
+    background-color: var(--branco--);
+    padding: 30px;
+    border-radius: 10px;
+    width: 88.5%;
+    box-shadow:
+    0 4px 8px rgba(255, 0, 90, 0.05),
+    0 8px 20px rgba(255, 0, 90, 0.04);
+    margin-top: 30px;
+}
+
+#barra_progresso_salario{
+    background-image: linear-gradient(135deg, #ff2156, #fa2b37);
+}
+
+.informacoes_progresso_salario{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.sessao_gastos{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 60px;
+}
+
+.adicionando-gasto{
+    margin-left: 100px;
+    background-color: var(--branco--);
+    padding: 30px;
+    border-radius: 10px;
+    width:90%;
+    box-shadow:
+    0 4px 8px rgba(255, 0, 90, 0.05),
+    0 8px 20px rgba(255, 0, 90, 0.04);
+    margin-top: 30px;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-gastos{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.form_categoria, .form_valor{
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form_categoria>label , .form_valor>label{
+    font-weight: 600;
+}
+
+#input_categoria, #input_valor{
+    padding: 4px;
+    border-radius: 6px;
+    border: 1px solid #ff2156;
+}
+
+#botao-adicionar-gasto{
+    background-image: linear-gradient(135deg, #ff2156, #fa2b37);
+    padding: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 7px;
+    border: none;
+}
+
+#botao-adicionar-gasto>p{
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+}
+
+.fa-plus{
+    position: relative;
+    display: flex;
+    padding: 10px;
+    font-size: 14px;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+#seus-gastos-titulo{
+    margin-top: 20px;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+#lista-gastos{
+    padding-left: 0;
+}
+
+.fa-trash{
+    position: relative;
+    left: 0;
+    top: 0;
+    display: flex;
+    padding: 10px;
+    font-size: 14px;
+    align-items: center;
+    justify-content: center;
+}
+
+.item-lista-gastos{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 7px;
+    padding: 5px;
+    border:1px solid var(--cinza--);
+    list-style: var(--vermelho--);
+}
+
+
+.item-lista-gastos>p{
+    margin: 0;
+    padding: 0;
+}
+
+.item-lista-gastos>div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+.item-lista-gastos>div>p{
+    margin: 0;
+    padding: 0;
+}
